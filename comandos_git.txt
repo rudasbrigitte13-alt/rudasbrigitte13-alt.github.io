@@ -1,0 +1,19 @@
+1. git --version
+- Definición: Sirve para revisar qué versión de Git tengo instalada.
+- Ejemplo: git --version
+
+2. git init
+- Definición: Inicia un repositorio. Le avisa a Git que empiece a vigilar esta carpeta.
+- Ejemplo: git init
+
+3. git add
+- Definición: Selecciona los archivos que quiero guardar. El punto (.) significa "guarda todo".
+- Ejemplo: git add .
+
+4. git commit
+- Definición: Guarda los archivos en la máquina del tiempo con un mensaje.
+- Ejemplo: git commit -m "Mi primer commit"
+
+5. git status
+- Definición: Te dice qué archivos cambiaste y qué falta por guardar.
+- Ejemplo: git status
